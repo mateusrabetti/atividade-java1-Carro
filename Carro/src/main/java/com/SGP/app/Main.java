@@ -1,4 +1,4 @@
-package com.SGP.modelos.app;
+package com.SGP.app;
 
 public class Main {
     
